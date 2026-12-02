@@ -53,9 +53,5 @@ dotfiles_path() {
   # shells started anywhere else (other terminals, multiplexers inside Rex).
   local rex="$HOME/Library/Application Support/com.superlogical.rex/RexServer/Versions/Current/Rex Server.app/Contents/MacOS"
   [[ -d $rex ]] && path+=("$rex")
-  # OrbStack's docker CLI. .zshrc sources OrbStack's init for its completions,
-  # but only interactive shells read that, and docker is also wanted by scripts,
-  # git hooks and tools started outside a terminal (Claude sessions under Rex).
-  [[ -d $HOME/.orbstack/bin ]] && path+=("$HOME/.orbstack/bin")
 }
 dotfiles_path

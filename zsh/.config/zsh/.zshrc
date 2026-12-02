@@ -64,7 +64,6 @@ complete -C "$HOMEBREW_PREFIX/bin/aws_completer" aws
 
 (( $+commands[mise] )) && eval "$(mise activate zsh)" # runtimes; prepends to PATH at each prompt
 (( $+commands[starship] )) && eval "$(starship init zsh)" && _prompt_setup # see functions/_prompt_*
-source ~/.orbstack/shell/init.zsh 2>/dev/null || : # docker completions (PATH is in ~/.zshenv)
 
 (( $+commands[fzf] )) && source <(fzf --zsh)
 (( $+commands[zoxide] )) && eval "$(zoxide init zsh)"
